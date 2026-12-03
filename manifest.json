@@ -1,0 +1,13 @@
+{
+  "name": "LAMZI® — بستنی لمزی",
+  "short_name": "LAMZI",
+  "description": "منوی دیجیتال بستنی لمزی — اهواز",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3EBDD",
+  "theme_color": "#241D19",
+  "lang": "fa",
+  "dir": "rtl"
+}
